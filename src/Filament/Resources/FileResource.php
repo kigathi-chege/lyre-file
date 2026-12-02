@@ -12,7 +12,7 @@ use Filament\Schemas\Schema;
 use Filament\Resources\Resource;
 use Filament\Tables;
 use Filament\Tables\Table;
-use FilamentTiptapEditor\TiptapEditor;
+use Filament\Forms\Components\RichEditor;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\SoftDeletingScope;
@@ -83,7 +83,7 @@ class FileResource extends Resource
                         '1:1',
                     ]),
 
-                TiptapEditor::make('description')
+                RichEditor::make('description')
                     ->columnSpanFull(),
             ]);
     }

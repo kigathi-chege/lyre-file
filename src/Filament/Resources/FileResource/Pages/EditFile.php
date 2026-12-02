@@ -8,7 +8,7 @@ use Filament\Resources\Pages\EditRecord;
 use Illuminate\Database\Eloquent\Model;
 use Filament\Forms;
 use Filament\Schemas\Schema;
-use FilamentTiptapEditor\TiptapEditor;
+use Filament\Forms\Components\RichEditor;
 
 class EditFile extends EditRecord
 {
@@ -21,7 +21,7 @@ class EditFile extends EditRecord
                 Forms\Components\TextInput::make('name')
                     ->maxLength(255)
                     ->columnSpanFull(),
-                TiptapEditor::make('description')
+                RichEditor::make('description')
                     ->columnSpanFull(),
             ]);
     }
